@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tomato Leaf Recognition Software — Development Specification</title>
+<style>
+  :root{
+    --bg:#f5f7fa; --card:#fff; --ink:#1f2733; --sub:#5c6b7a;
+    --line:#e5eaf0; --accent:#2e6b9e; --accent2:#3b8a6b; --soft:#eef4fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.65}
+  .wrap{max-width:860px;margin:0 auto;padding:40px 20px 60px}
+  .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-size:28px;line-height:1.3;margin:10px 0 6px;letter-spacing:-.01em}
+  .zh{font-size:15px;color:var(--sub);margin:0 0 22px}
+  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+  .kpi div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .kpi .n{font-size:20px;font-weight:700;color:var(--accent)}
+  .kpi .l{font-size:12px;color:var(--sub);margin-top:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:28px 30px;box-shadow:0 4px 20px rgba(20,40,70,.04);margin-bottom:20px}
+  .card h2{font-size:17px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+  .card h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;
+    text-decoration:none;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:600;
+    transition:background .15s,transform .15s}
+  .btn:hover{background:#245785;transform:translateY(-1px)}
+  .btn.alt{background:var(--soft);color:var(--accent);border:1px solid #cfe0f0;margin-left:10px}
+  .btn.alt:hover{background:#e3eef8}
+  .meta{font-size:13px;color:var(--sub);margin-top:14px}
+  .meta code{background:var(--soft);padding:2px 6px;border-radius:5px;font-size:12px;color:var(--ink);word-break:break-all}
+  p{margin:0 0 12px;color:var(--sub);font-size:14px}
+  .foot{text-align:center;color:#9aa7b4;font-size:12px;margin-top:30px}
+  @media(max-width:640px){.kpi{grid-template-columns:repeat(2,1fr)}.btn.alt{display:inline-flex;margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Engineering Technical Document · Software Development Specification</div>
+  <h1>Tomato Leaf Recognition Software<br>Development Specification</h1>
+  <p class="zh">番茄叶片识别软件开发说明书 · 工程技术文档</p>
+
+  <div class="kpi">
+    <div><div class="n">PDF</div><div class="l">文档格式</div></div>
+    <div><div class="n">1.3 MB</div><div class="l">文件大小</div></div>
+    <div><div class="n">EN</div><div class="l">文档语言</div></div>
+    <div><div class="n">v1.0</div><div class="l">版本</div></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>查看文档</h2>
+    <p>点击下方按钮在线阅读或下载完整开发说明书（PDF，浏览器可直接内嵌打开）。</p>
+    <a class="btn" href="https://18210223231xw.github.io/Tomato_Leaf_Recognition_Software/Tomato%20Leaf%20Recognition%20Software%20Development%20Specification.pdf" target="_blank" rel="noopener">📄 打开 PDF 说明书</a>
+    <a class="btn alt" href="https://18210223231xw.github.io/Tomato_Leaf_Recognition_Software/Tomato%20Leaf%20Recognition%20Software%20Development%20Specification.pdf" download="Tomato_Leaf_Recognition_Software_Development_Specification.pdf">⬇ 下载 PDF</a>
+    <div class="meta">直链：<code>https://18210223231xw.github.io/Tomato_Leaf_Recognition_Software/Tomato%20Leaf%20Recognition%20Software%20Development%20Specification.pdf</code></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot" style="background:var(--accent2)"></span>About This Document</h2>
+    <p>This document is the software development specification for the Tomato Leaf Recognition Software, covering system design, module structure, and implementation details in an engineering technical-document format.</p>
+    <p>本文件为「番茄叶片识别软件」的软件开发说明书，按工程技术文档规范编制，供项目评审与交付查阅。</p>
+  </div>
+
+  <div class="foot">Tomato_Leaf_Recognition_Software · GitHub Pages</div>
+</div>
+</body>
+</html>
